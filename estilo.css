@@ -539,3 +539,29 @@ a[href*="login"], a[href*="sesion"], .login, .btn-login{
     margin-top: 10px !important;
   }
 }
+footer{
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: flex-start !important;
+  text-align: left !important;
+  gap: 40px !important;
+  padding: 25px 40px !important;
+}
+footer > div:first-child{
+  text-align: left !important;
+}
+footer > div:last-child{
+  text-align: right !important;
+}
+
+@media (max-width: 600px){
+  footer{
+    flex-direction: column !important;
+    text-align: center !important;
+    align-items: center !important;
+    gap: 15px !important;
+  }
+  footer > div{
+    text-align: center !important;
+  }
+}
