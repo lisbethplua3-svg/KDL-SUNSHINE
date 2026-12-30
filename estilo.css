@@ -527,3 +527,15 @@ a[href*="login"], a[href*="sesion"], .login, .btn-login{
   display: inline-block !important;
   margin-top: 8px !important;
 }
+@media (max-width: 600px){
+  header{
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+  }
+  header .login, header a:last-child{
+    width: 100% !important;
+    display: block !important;
+    text-align: center !important;
+    margin-top: 10px !important;
+  }
+}
