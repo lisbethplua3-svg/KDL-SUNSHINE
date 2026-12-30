@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KDL-SUNSHINE</title>
+<link rel="icon" type="image/jpeg" href="favicon.jpg">
+<link rel="stylesheet" type="text/css" href="estilo.css">
+</head>
+<body bgcolor="#FFE4C4">
+
+<!--LOGO-->
+<div class="logo">
+  <img src="logo.jpeg" alt="Mi logo">
+  <div class="red-logo">
+    <font face="Arial Black" color="#2E7D32" size="6">KDL-SUNSHINE<br></font>
+    <font face="Arial Black" color="#FF8F00" size="5">"Como el sol, tu salud también puede brillar todos los días"</font>
+  </div>
+</div>
+
+<div id="header">
+  <ul class="milo">
+    <li><a href="#">RUTINAS DE SALUD</a></li>
+    <li><a href="#">INICIO</a>
+      <ul>
+        <li><a href="pagina1.html">INFORMACIÓN DE LA PÁGINA</a></li>
+      </ul>
+    </li>
+    <li><a href="pagina2.html">EJERCICIOS</a></li>
+    <li><a href="pagina3.html">HÁBITOS SALUDABLES</a>
+    </li>
+    <li class="login" id="opcionLogin">
+      <a href="#" id="abrirLogin">INICIAR SESIÓN</a>
+    </li>
+    <li id="bienvenidaUsuario" style="display:none;">
+      <span id="nombreUsuario"></span>
+      <button id="cerrarSesion">Cerrar sesión</button>
+    </li>
+  </ul>
+</div>
+
+<!-- PRESENTACIÓN PRINCIPAL -->
+<section class="inicio">
+  <div class="portada">
+    <img src="naturaleza.jfif" alt="Paisaje natural">
+  </div>
+  <div class="bienvenida">
+    <h1>BIENVENIDOS A KDL-SUNSHINE</h1>
+    <h2>Un estilo de vida saludable comienza contigo</h2>
+    <p>Descubre la importancia de cuidar tu cuerpo,
+      mantener buenos hábitos y encontrar el equilibrio
+      en tu vida.
+    </p>
+  </div>
+
+  <!-- CONÓCENOS -->
+  <section class="conocenos">
+    <h1>CONÓCENOS</h1>
+    <div class="contenido-conocenos">
+      <div class="info">
+        <h2>Sobre nosotros</h2>
+        <p>KDL-SUNSHINE es un espacio dedicado a promover la importancia de llevar un estilo de vida saludable mediante información sobre el ejercicio, la alimentación y los buenos hábitos.</p>
+      </div>
+      <div class="info">
+        <h2>Nuestra misión</h2>
+        <p>Compartir información útil y práctica que ayude a las personas a conocer y adoptar hábitos saludables en su vida cotidiana, para prevenir y controlar enfermedades causadas por una mala alimentación y falta de actividad física.</p>
+      </div>
+      <div class="info">
+        <h2>Nuestra visión</h2>
+        <p>Ser una página web informativa que enseñe a las personas a cuidar su bienestar, mejorar su calidad de vida y tomar mejores decisiones sobre su salud.</p>
+      </div>
+      <div class="info">
+        <h2>Nuestro propósito</h2>
+        <p>Fomentar el cuidado personal, la actividad física y una alimentación equilibrada, brindando dietas y ejercicios caseros para construir una vida más saludable, incluso para quienes no pueden costear medicamentos caros.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="frase">
+    <h2>¡TU BIENESTAR ES NUESTRA PRIORIDAD!</h2>
+    <p>Pequeños cambios pueden hacer una gran diferencia.</p>
+  </div>
+</section>
+
+<!-- PIE DE PÁGINA -->
+<footer class="pie">
+  <div class="pie-izq">
+    <h3>KDL-SUNSHINE</h3>
+    <p>"Como el sol, tu salud también puede brillar todos los días"</p>
+    <p>© 2026 KDL-SUNSHINE - Todos los derechos reservados</p>
+  </div>
+  <div class="pie-der">
+    <h3>¿Cómo contactarnos?</h3>
+    <p>Dayanna G: dayanna.gavilanes.0095@estudiante.edu.ec</p>
+    <p>Lisbeth: lisbeth.plua.7163@estudiante.edu.ec</p>
+    <p>Dayanna C: dayanna.chalen.0871@estudiante.edu.ec</p>
+  </div>
+</footer>
+
+<!-- VENTANA DE INICIO DE SESIÓN -->
+<div id="ventanaLogin" class="modal">
+  <div class="contenido-login">
+    <span class="cerrar" id="cerrarLogin">&times;</span>
+    <h2>KDL-SUNSHINE</h2>
+
+    <!-- INICIO DE SESIÓN -->
+    <div id="formLogin">
+      <h3>¡Bienvenido!</h3>
+      <p>Inicia sesión para continuar</p>
+      <form id="form-login-real">
+        <input type="email" id="login-correo" placeholder="Correo electrónico" required>
+        <input type="password" id="login-clave" placeholder="Contraseña" required>
+        <button type="submit">INICIAR SESIÓN</button>
+      </form>
+      <p class="registro">
+        ¿No tienes cuenta?
+        <a href="#" id="linkRegistro">Regístrate</a>
+      </p>
+    </div>
+
+    <!-- FORMULARIO DE REGISTRO -->
+    <div id="formRegistro" style="display:none;">
+      <h3>¡Crea tu cuenta!</h3>
+      <p>Regístrate para formar parte de KDL-SUNSHINE</p>
+      <form id="form-registro-real">
+        <input type="text" id="reg-nombre" placeholder="Nombre completo" required>
+        <input type="email" id="reg-correo" placeholder="Correo electrónico" required>
+        <input type="password" id="clave" placeholder="Crear contraseña" required>
+
+        <!-- ¿QUÉ ENFERMEDAD TIENES? -->
+        <label class="label-enfermedad">¿Qué tipo de enfermedad tienes?</label>
+        <select id="enfermedad-registro" onchange="mostrarOtraRegistro()">
+          <option value="">Elige una opción...</option>
+          <option value="hipertension">Hipertensión arterial</option>
+          <option value="diabetes">Diabetes</option>
+          <option value="higado">Hígado graso</option>
+          <option value="anemia">Anemia</option>
+          <option value="ninguna">Ninguna, solo quiero estar en forma</option>
+        </select>
+
+        <!-- Si elige OTRA, sale para escribir -->
+        <input type="text" id="otra-enfermedad-registro" placeholder="Escribe tu enfermedad..." style="display:none;">
+
+        <!-- AVISO IMPORTANTE -->
+        <div id="mensaje-registro" class="aviso-importante" style="display:none;">
+          <b>Aviso Importante</b>
+          <p id="texto-aviso">Nuestras recomendaciones han sido evaluadas por profesionales de la salud y sólo sirven de guía. Si tienes una enfermedad grave, te recomendamos que consultes siempre con tu médico antes de hacer cualquiera de nuestros ejercicios o recetas.</p>
+        </div>
+
+        <button type="submit">CREAR CUENTA</button>
+      </form>
+      <p>
+        ¿Ya tienes cuenta?
+        <a href="#" id="volverLogin">Inicia sesión</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

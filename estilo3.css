@@ -1,0 +1,127 @@
+/* ===== 1. RESETEO: Quita márgenes feos que pone el navegador ===== */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+
+/* ===== 2. CUERPO: Fondo celestito, ancho de celu, centrado ===== */
+body{background:#dff2ff;padding:16px 12px 100px;color:#1e3a5f;max-width:480px;margin:0 auto}
+
+/* ===== 3. CABECERA ===== */
+header{text-align:center}
+.logo{font-size:26px;font-weight:900;color:#3aa7e0} /* Logo KDL */
+.logo span{color:#8a6fe8} /* Solo SUNSHINE en lila */
+h1{font-size:26px;margin:14px 0 4px;color:#1e3a5f} /* Título grande "Tu plan" */
+h1 span{background:#c9b6ff;padding:2px 12px;border-radius:20px;color:#4a2f8a} /* Cajita lila de la enfermedad */
+.sub{color:#5a7aa0;font-size:14px;margin-bottom:16px} /* Texto chiquito abajo del título */
+
+/* BARRA CELESTE DE ARRIBA - donde va el logo y el botón de volver */
+  header{ 
+    background:#BDE6FF; 
+    padding:15px 20px; 
+    display:flex; 
+    justify-content:space-between; 
+    align-items:center; 
+     }
+
+  /* BOTÓN ROJITO PARA VOLVER A INICIO */
+  .btn-volver{ 
+    background:#2FA3E0; 
+    color:white; 
+    padding:10px 15px; 
+    border-radius:20px; 
+    text-decoration:none; 
+    font-weight:bold; 
+     }
+
+/*TITULO TU PLAN*/
+#titulo-plan{
+  text-align: center;
+  width: 100%;
+}
+/* ===== 4. LOGIN: Botones para elegir enfermedad ===== */
+.opcion{background:white;border-radius:22px;padding:16px;margin-bottom:12px;display:flex;gap:12px;align-items:center;cursor:pointer;border:3px solid transparent;text-align:left;width:100%} /* Cada cajita de Anemia, Diabetes... */
+.opcion.activa{border-color:#8a6fe8;background:#f7f4ff} /* Cuando le das clic, se pone lila para saber que la elegiste */
+.opcion span{font-size:36px} /* El emoji grande 🩸🍬 */
+input,textarea{width:100%;padding:12px;border:2px solid #dff2ff;border-radius:14px;margin-bottom:10px;font-size:14px} /* Cajas para escribir nombre, nota */
+
+/* ===== 5. TARJETA DE CADA DÍA: Cajita blanca de Lunes, Martes... ===== */
+.dia{background:white;border-radius:22px;padding:12px;margin-bottom:12px;display:flex;gap:10px;box-shadow:0 4px 12px #0001}
+.dia-info{width:62px;flex-shrink:0;text-align:center} /* Lado izquierdo: Lun, Martes */
+.badge{display:block;text-align:center;padding:7px 0;border-radius:50%;color:white;font-weight:900;font-size:16px} /* Círculo de color */
+.lun{background:#b39dff}.mar{background:#6ec6f5}.mie{background:#b39dff}.jue{background:#6ec6f5}.vie{background:#b39dff}.sab{background:#6ec6f5}.dom{background:#b39dff} /* Colores que se alternan lila/celeste */
+.dia-info h2{font-size:15px;margin:6px 0 4px} /* Palabra "Lunes" */
+.tag{font-size:10px;background:#eaf6ff;padding:4px 4px;border-radius:10px;display:block;text-align:center} /* Etiquetita "Hierro + Vit C" */
+
+/* ===== 6. LAS 3 COMIDAS ===== */
+.comidas{flex:1;display:flex;gap:8px} /* Pone las 3 fotitos en fila */
+.plato{flex:1;text-align:center;cursor:pointer;min-width:0} /* Cada plato */
+.plato img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px;display:block} /* Foto cuadradita, no largota */
+.etiqueta{font-size:9px;font-weight:800;padding:2px 6px;border-radius:10px;display:inline-block;margin:4px 0 3px} /* Pastillita Desayuno/Almuerzo/Cena */
+.des{background:#dff2ff;color:#1e7bb8} /* Desayuno = celeste */
+.alm{background:#e9e1ff;color:#5b3bb8} /* Almuerzo = lila */
+.cen{background:#d6efff;color:#1e5a8a} /* Cena = azul */
+.plato p{font-size:11px;font-weight:600;line-height:1.2} /* Nombre del plato */
+
+/* ===== 7. DIARIO ===== */
+.card{background:white;border-radius:22px;padding:16px;margin-bottom:14px;box-shadow:0 4px 12px #0001} /* Cajita blanca del diario */
+.caritas{display:flex;justify-content:space-between;margin-bottom:12px} /* Fila de caritas 😭🙂🤩 */
+.caritas button{font-size:28px;background:#f0f8ff;border:2px solid #dff2ff;border-radius:14px;padding:8px 10px;cursor:pointer} /* Cada carita */
+.caritas button.activo{background:#c9b6ff} /* Carita elegida se pone lila */
+.check{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px} /* Cajitas de síntomas */
+.check label{background:#eaf6ff;padding:8px 12px;border-radius:20px;font-size:13px} /* Cada síntoma */
+.check input{display:none} /* Esconde el cuadrito feo del checkbox */
+.progreso{font-size:32px;font-weight:900;color:#8a6fe8;text-align:center} /* Número grande del promedio */
+
+/* ===== 8. MODAL: Ventanita de la receta al dar clic ===== */
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:99;align-items:flex-end;justify-content:center} /* Fondo oscuro, escondido */
+.modal.abierto{display:flex} /* Cuando le das clic, se muestra */
+.caja{background:white;width:100%;max-width:480px;max-height:88vh;overflow:auto;border-radius:24px 24px 0 0;padding:20px} /* Cajita blanca de la receta */
+.caja img{width:100%;height:180px;object-fit:cover;border-radius:16px} /* Foto grande de la receta */
+.btn{width:100%;background:#8a6fe8;color:white;border:none;padding:13px;border-radius:14px;font-size:16px;font-weight:800;margin-top:14px} /* Botón lila Cerrar / Entrar */
+
+/* ===== 9. BARRA DE ABAJO ===== */
+nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;background:white;display:flex;justify-content:space-around;padding:12px 0;border-top:1px solid #eee}
+nav button{background:none;border:none;color:#999;font-size:20px;text-align:center;cursor:pointer;padding:6px 12px;border-radius:20px;line-height:1.1}
+nav button span{display:block;font-size:13px;margin-top:3px}
+nav button.activo{color:#2FA3E0;font-weight:800;background:#D6F0FF}
+
+/* ===== 10. EN COMPU: Se hace ancho, 3 días por fila, Domingo centrado ===== */
+@media (min-width: 768px){
+  body{max-width:1100px;padding:24px 24px 120px} /* En compu más ancho */
+  h1{font-size:36px}
+  #calendario{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;align-items:start} /* 3 columnas */
+  .dia{flex-direction:column;margin-bottom:0;padding:16px} /* Tarjeta vertical */
+  #calendario > .dia:nth-child(7){grid-column:2/3 !important} /* Domingo al centro, porque es el 7mo */
+  .dia-info{width:100%;display:flex;align-items:center;gap:10px;text-align:left}
+  nav{max-width:1100px}
+}
+
+.chip-sintoma{display:inline-block;background:#f1f1f1;padding:8px 14px;border-radius:20px;cursor:pointer;margin:4px}
+.chip-sintoma input{display:none}
+.chip-sintoma:has(input:checked){background:#2FA3E0;color:white}
+
+.plato{position:relative}
+.corazon{position:absolute;top:8px;right:8px;z-index:2;background:white;border:none;border-radius:50%;width:36px;height:36px;font-size:18px;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+
+body{padding-bottom:90px}
+nav{z-index:10}
+.corazon{z-index:1}
+
+.lista-fav{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:10px}
+.lista-fav .plato{width:auto}
+.lista-fav .plato img{width:100%;height:140px;object-fit:cover;border-radius:12px}
+.lista-fav .plato p{font-size:13px;text-align:center}
+
+#pantalla-perfil{text-align:center;padding:20px}
+#pantalla-perfil header{text-align:center}
+#pantalla-perfil header h1{text-align:center;margin:0 auto}
+#pantalla-perfil p{margin:5px}
+#pantalla-perfil button{display:block;margin:20px auto}
+
+/* Para que se vea bien en cel */
+@media (max-width: 600px){
+  body{padding: 12px !important}
+  img{max-width: 100% !important; height: auto !important}
+  h1{font-size: 24px !important}
+  h2{font-size: 19px !important}
+  p, li{font-size: 14px !important}
+  nav{flex-wrap: wrap !important}
+}

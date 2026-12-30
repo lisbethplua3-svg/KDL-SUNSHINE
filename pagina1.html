@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>KDL SUNSHINE - Inicio</title>
+  <link rel="icon" type="image/jpeg" href="favicon.jpg">
+	<link rel="stylesheet" type="text/css" href="estilo1.css">
+</head>
+<body>
+  <!-- MENSAJE DE BLOQUEO -->
+<div id="bloqueo" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); z-index:999; justify-content:center; align-items:center;">
+  <div style="background:white; padding:30px; border-radius:20px; text-align:center; max-width:300px;">
+    <h3>🔒 Necesitas iniciar sesión</h3>
+    <p>Para acceder a la información de la página necesitas iniciar sesión.</p>
+    <button onclick="irALogin()" style="background:#e75480; color:white; border:none; padding:10px 20px; border-radius:20px; cursor:pointer;">Ir a iniciar sesión</button>
+  </div>
+</div>
+<header>
+  <h2>KDL-SUNSHINE ☀️</h2>
+  <a class="btn-volver" href="index.html">← Volver a Inicio</a>
+</header>
+<div class="contenedor">
+  <h1>Información de la página</h1>
+  <div class="intro">
+    <p><b>KDL-SUNSHINE</b> es una página informativa creada para promover un estilo de vida saludable mediante la alimentación balanceada, el ejercicio en casa y los buenos hábitos.</p>
+  </div>
+  <h2 style="text-align:center; color:#E65100;">Sitios Web Recomendados</h2>
+  <div class="tarjetas">
+    <div class="card">
+      <h3>OMS</h3>
+      <p>Información sobre alimentación y actividad física.</p>
+      <a href="https://www.who.int/es" target="_blank">Visitar sitio →</a>
+    </div>
+    <div class="card">
+      <h3>Ministerio de Salud del Ecuador</h3>
+      <p>Guías de salud en Ecuador.</p>
+      <a href="https://www.salud.gob.ec" target="_blank">Visitar sitio →</a>
+    </div>
+    <div class="card">
+      <h3>MedlinePlus</h3>
+      <p>Explica enfermedades en palabras fáciles.</p>
+      <a href="https://medlineplus.gov/spanish/" target="_blank">Visitar sitio →</a>
+    </div>
+    <div class="card">
+      <h3>OPS</h3>
+      <p>Salud en América y prevención de enfermedades.</p>
+      <a href="https://www.paho.org/es" target="_blank">Visitar sitio →</a>
+    </div>
+  </div>
+  <div class="aviso">
+    <b>⚠️ Aviso importante:</b> La información de esta página es informativa y no reemplaza la consulta con un médico o nutricionista.
+  </div>
+</div>
+<footer>KDL-SUNSHINE - Vive saludable ☀️</footer>
+<script>
+// Si no hay sesión, muestra la ventanita
+function verificarSesionBloqueo(){
+  let sesion = localStorage.getItem('usuarioActivo');
+  if(!sesion){
+    let bloqueo = document.getElementById('bloqueo');
+    if(bloqueo){
+      bloqueo.style.display = 'flex';
+    }
+  }
+}
+
+function irALogin(){
+  window.location.href = 'index.html';
+}
+
+window.addEventListener('load', verificarSesionBloqueo);
+</script>
+</body>
+</html>

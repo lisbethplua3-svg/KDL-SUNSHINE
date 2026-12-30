@@ -1,0 +1,103 @@
+  /* FONDO DE TODA LA PÁGINA - color cremita clarito */
+  body{ 
+    margin:0; 
+    font-family:Arial; 
+    background:#FFFDE7; 
+    color:#4E342E; 
+     }
+
+  /* BARRA AMARILLA DE ARRIBA - donde va el logo y el botón de volver */
+  header{ 
+    background:#FFC107; 
+    padding:15px 20px; 
+    display:flex; 
+    justify-content:space-between; 
+    align-items:center; 
+     }
+
+  /* BOTÓN ROJITO PARA VOLVER A INICIO */
+  .btn-volver{ 
+    background:#D84315; 
+    color:white; 
+    padding:10px 15px; 
+    border-radius:20px; 
+    text-decoration:none; 
+    font-weight:bold; 
+     }
+
+  /* CONTENEDOR - para que todo quede centrado y no pegado a los bordes */
+  .contenedor{ 
+    max-width:900px; 
+    margin:0 auto; 
+    padding:20px; 
+     }
+
+  /* TÍTULO PRINCIPAL - Información de la página en rojito */
+  h1{ 
+    color:#D84315; 
+    text-align:center;
+     }
+
+  /* CUADRITO BLANCO DE LA INTRODUCCIÓN */
+  .intro{ 
+    background:white; 
+    padding:20px; 
+    border-radius:15px; 
+    text-align:center; 
+     }
+
+  /* PARA QUE LOS CUADRITOS QUEDEN 2 ARRIBA Y 2 ABAJO */
+  .tarjetas{ 
+    display:grid; 
+    grid-template-columns:1fr 1fr; 
+    gap:15px; 
+    margin-top:20px; 
+     }
+
+  /* CADA CUADRITO BLANCO - OMS, Ministerio, etc. */
+  .card{ 
+    background:white; 
+    border:2px solid #FFC107; 
+    border-radius:15px; 
+    padding:20px;
+     }
+
+  /* TÍTULO DE CADA CUADRITO EN NARANJA */
+  .card h3{ 
+    color:#E65100;
+     }
+
+  /* LINK DE CADA CUADRITO - el de Visitar sitio */
+  .card a{ 
+    color:#D84315; 
+    font-weight:bold; 
+    text-decoration:none;
+     }
+
+  /* CUADRITO AMARILLO DEL AVISO IMPORTANTE */
+  .aviso{ 
+    background:#FFF9C4; 
+    border-left:6px solid #FFB300; 
+    padding:15px; 
+    border-radius:10px; 
+    margin-top:20px;
+     }
+
+  /* PIE DE PÁGINA AMARILLO */
+  footer{ 
+    background:#FFB300; 
+    text-align:center; 
+    padding:15px; 
+    margin-top:30px; 
+    font-weight:bold;
+     }
+
+  /* Para que se vea bien en cel */
+@media (max-width: 600px){
+  body{padding: 12px !important}
+  img{max-width: 100% !important; height: auto !important}
+  h1{font-size: 24px !important}
+  h2{font-size: 19px !important}
+  p, li{font-size: 14px !important}
+  nav{flex-wrap: wrap !important}
+}
