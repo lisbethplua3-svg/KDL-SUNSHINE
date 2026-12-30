@@ -484,3 +484,32 @@ ul, ol {
     text-align: center !important;
   }
 }
+*{
+  box-sizing: border-box !important;
+  max-width: 100% !important;
+}
+html, body{
+  overflow-x: hidden !important;
+  width: 100% !important;
+}
+footer, .pie, .footer{
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+.barra, nav, .menu{
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+}
+.barra a, nav a, .menu a{
+  flex: 1 1 50% !important;
+  text-align: center !important;
+  padding: 10px 5px !important;
+  font-size: 13px !important;
+}
