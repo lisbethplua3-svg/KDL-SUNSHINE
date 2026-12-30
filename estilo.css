@@ -612,3 +612,15 @@ footer.pie{
   }
   .pie-izq, .pie-der{ text-align: center !important; }
 }
+@media (max-width: 600px){
+  ul.milo li ul{
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    background: #FFD54F !important;
+  }
+  ul.milo li ul li a{
+    font-size: 11px !important;
+    padding: 8px !important;
+  }
+}
