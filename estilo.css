@@ -473,3 +473,14 @@ ul, ol {
     font-size: 14px !important;
   }
 }
+@media (max-width: 600px){
+  .barra, nav{
+    display: flex !important;
+    flex-wrap: wrap !important;
+  }
+  .barra a, nav a{
+    flex: 1 1 45% !important;
+    font-size: 12px !important;
+    text-align: center !important;
+  }
+}
