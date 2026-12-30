@@ -440,3 +440,36 @@ ul, ol {
   p, li{font-size: 14px !important}
   nav{flex-wrap: wrap !important}
 }
+/* ARREGLO PARA CEL */
+@media (max-width: 600px){
+  body{padding: 0 !important; overflow-x: hidden !important}
+  header, section, div{max-width: 100% !important; box-sizing: border-box}
+  img{max-width: 100% !important; height: auto !important}
+  nav{flex-wrap: wrap !important; height: auto !important; padding: 8px 4px !important}
+  nav a{font-size: 11px !important; padding: 6px 4px !important; flex: 1 1 40% !important; text-align: center}
+  h1{font-size: 24px !important; text-align: center}
+  h2{font-size: 19px !important; text-align: center}
+  p{font-size: 14px !important; padding: 0 12px}
+}
+
+/* ARREGLO LOGO EN CEL */
+@media (max-width: 600px){
+  .logo{
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 2px !important;
+  }
+  .logo img{
+    width: 90px !important;
+    height: auto !important;
+  }
+  .red-logo font{
+    font-size: 22px !important;
+    display: block !important;
+    line-height: 1.2 !important;
+  }
+  .red-logo font + font{
+    font-size: 14px !important;
+  }
+}
