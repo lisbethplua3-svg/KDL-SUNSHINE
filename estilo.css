@@ -513,3 +513,17 @@ footer, .pie, .footer{
   padding: 10px 5px !important;
   font-size: 13px !important;
 }
+header, .cabecera, .top{
+  display: flex !important;
+  flex-wrap: wrap !important;
+  width: 100% !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+header a, .cabecera a{
+  flex-shrink: 1 !important;
+}
+a[href*="login"], a[href*="sesion"], .login, .btn-login{
+  display: inline-block !important;
+  margin-top: 8px !important;
+}
