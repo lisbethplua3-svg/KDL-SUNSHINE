@@ -393,7 +393,7 @@ function mostrarPerfil(){
   if(tituloNombre && nombreGuardado){
   tituloNombre.textContent = nombreGuardado;
 }
-  let favs = JSON.parse(localStorage.getItem('favoritos') || '[]');
+let favs = JSON.parse(localStorage.getItem('favoritos_' + user) || '[]');
   document.getElementById('nombre-perfil').textContent = localStorage.getItem('miNombre') || 'Tu nombre';
   document.getElementById('plan-perfil').textContent = 'Tienes ' + favs.length + ' favoritos 💙';
   document.getElementById('plan2-perfil').textContent = 'Tu plan: ' + (INFO_ENFERMEDAD[getEnfermedad()]?.titulo || 'Balanceado');
