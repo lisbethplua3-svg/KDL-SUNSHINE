@@ -221,5 +221,19 @@ botonesCerrar.forEach(function(btnCerrarSesion){
     alert('Sesión cerrada. ¡Vuelve pronto! ');
   });
 });
-
+// OJITO PARA VER CONTRASEÑA - SOLO OJITO
+document.querySelectorAll('.togglePassword').forEach(boton => {
+  boton.addEventListener('click', function () {
+    const input = this.previousElementSibling;
+    if (input.type === 'password') {
+      input.type = 'text';
+      this.style.opacity = '1';
+      this.style.textDecoration = 'none';
+    } else {
+      input.type = 'password';
+      this.style.opacity = '0.4';
+      this.style.textDecoration = 'line-through';
+    }
+  });
+});
 window.addEventListener('load', mostrarBienvenida);
