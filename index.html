@@ -108,8 +108,11 @@
       <p>Inicia sesión para continuar</p>
       <form id="form-login-real">
         <input type="email" id="login-correo" placeholder="Correo electrónico" required>
-        <input type="password" id="login-clave" placeholder="Contraseña" required>
-        <button type="submit">INICIAR SESIÓN</button>
+    <div class="password-container">
+     <input type="password" id="login-clave" placeholder="Contraseña" required>
+     <button type="button" class="togglePassword">👁️</button>
+    </div>        
+      <button type="submit">INICIAR SESIÓN</button>
       </form>
       <p class="registro">
         ¿No tienes cuenta?
@@ -124,8 +127,10 @@
       <form id="form-registro-real">
         <input type="text" id="reg-nombre" placeholder="Nombre completo" required>
         <input type="email" id="reg-correo" placeholder="Correo electrónico" required>
-        <input type="password" id="clave" placeholder="Crear contraseña" required>
-
+    <div class="password-container">
+   <input type="password" id="clave" placeholder="Crear contraseña" required>
+   <button type="button" class="togglePassword">👁️</button>
+    </div>
         <!-- ¿QUÉ ENFERMEDAD TIENES? -->
         <label class="label-enfermedad">¿Qué tipo de enfermedad tienes?</label>
         <select id="enfermedad-registro" onchange="mostrarOtraRegistro()">
